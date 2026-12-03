@@ -3,7 +3,7 @@
 
 <p align="center">
   Full Stack Software Engineer building web and mobile applications, backend systems, and scalable business solutions.
-  React • Next.js • Angular • React Native • Node.js • NestJS • PHP • Laravel • WordPress • Java • Spring Boot • PostgreSQL •   MongoDB
+  React • Next.js • Angular • React Native • Node.js • NestJS • PHP • Laravel • WordPress • Java • Spring Boot • PostgreSQL •   • MySQL • MongoDB
 </p>
 
 <p align="center">
