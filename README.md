@@ -44,7 +44,6 @@ Currently expanding my expertise in Java, Spring Boot, cloud infrastructure, and
 | **Tripnest** <br/> [Live Demo](https://tripnest-lboc.onrender.com/) • [Repository](https://github.com/davi-p-oliveira-11/tripnest)    | React, TypeScript, Node.js, Express, PostgreSQL | Full-stack hotel booking app built with React + TypeScript, Express, and MongoDB. Clean architecture,, Tailwind 3 for styling. |
 | **Mercury API** <br/> [Live Demo]() • [Repository](https://github.com/davi-p-oliveira-11/mercury-ecommerce-api)    | TypeScript, Node.js, Fastify, PostgreSQL | Mercury API is a production-oriented REST API built with TypeScript, Fastify, Prisma, PostgreSQL, Zod, and OpenAPI. It demonstrates modern backend architecture, authentication, validation, and scalable API design.
 | **Parallax** <br/> [Live Demo]() • [Repository](https://github.com/davi-p-oliveira-11/parallax) | Angular, Node.js, NestJs, MongoDB  | Parallax is a full-stack blogging platform built with Angular, NestJS, TypeScript, Prisma, and MongoDB. It features user authentication, blog post management, REST APIs, image uploads, and a responsive Tailwind CSS interface, showcasing practical full-stack TypeScript development.
-| 
 
 
 ## 🛠 Core Stack
