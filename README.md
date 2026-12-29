@@ -44,7 +44,7 @@ Currently expanding my expertise in Java, Spring Boot, cloud infrastructure, and
 | **Tripnest** <br/> [Live Demo](https://tripnest-lboc.onrender.com/) • [Repository](https://github.com/davi-p-oliveira-11/tripnest)    | React, TypeScript, Node.js, Express, PostgreSQL | Full-stack hotel booking app built with React + TypeScript, Express, and MongoDB. Clean architecture,, Tailwind 3 for styling. |
 | **Mercury API** <br/> [Live Demo]() • [Repository](https://github.com/davi-p-oliveira-11/mercury-ecommerce-api)    | TypeScript, Node.js, Fastify, PostgreSQL | Mercury API is a production-oriented REST API built with TypeScript, Fastify, Prisma, PostgreSQL, Zod, and OpenAPI. It demonstrates modern backend architecture, authentication, validation, and scalable API design.
 | **Parallax** <br/> [Live Demo]() • [Repository](https://github.com/davi-p-oliveira-11/parallax) | Angular, Node.js, NestJs, MongoDB  | Parallax is a full-stack blogging platform built with Angular, NestJS, TypeScript, Prisma, and MongoDB. It features user authentication, blog post management, REST APIs, image uploads, and a responsive Tailwind CSS interface, showcasing practical full-stack TypeScript development.
-| **Loom** <br/> [Live Demo]() • [Repository](https://github.com/davi-p-oliveira-11/loom) | React Native, Expo, Typescript   | Loom is a modern mobile social platform built with React Native, Expo, and TypeScript. Inspired by Threads, it delivers a polished experience for creating posts, engaging with conversations, exploring profiles, and navigating a responsive, mobile-first social feed.
+| 
 
 
 ## 🛠 Core Stack
@@ -65,7 +65,7 @@ Currently expanding my expertise in Java, Spring Boot, cloud infrastructure, and
   <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs" />
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular" /> 
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+ <!-- <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> -->
   <img src="https://img.shields.io/badge/-Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
   <img src="https://img.shields.io/badge/shadcn%2Fui-111111?style=for-the-badge&logo=tailwind-css&logoColor=white" />
